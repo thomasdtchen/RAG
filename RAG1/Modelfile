@@ -1,0 +1,2 @@
+FROM ./bge-base-en-v1.5-f32.gguf
+TEMPLATE """{{ .Prompt }}"""
